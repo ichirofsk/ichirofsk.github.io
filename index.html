@@ -304,6 +304,9 @@ Evandro Ichiro Fuse Sakai</a>
 <sc-if value="{{p.hasLink2}}" hint-placeholder-val="{{ false }}">
 <a href="{{p.link2}}" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; margin-top: -10px; font-weight: 700; color: {{c.ink}}; text-underline-offset: 4px">{{t.seeStore}}</a>
 </sc-if>
+<sc-if value="{{p.hasVideo}}" hint-placeholder-val="{{ false }}">
+<a href="{{p.video}}" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; margin-top: -10px; font-weight: 700; color: {{c.ink}}; text-underline-offset: 4px">{{t.seeVideo}}</a>
+</sc-if>
 </div>
 </article>
 </sc-for>
@@ -499,6 +502,7 @@ incident: ['assets/incident-1.jpg', 'assets/incident-2.jpg', 'assets/incident-3.
 cubage: ['assets/cubage-1.jpg', 'assets/cubage-2.jpg', 'assets/cubage-3.jpg', 'assets/cubage-4.jpg'],
 antikaos: ['assets/antikaos-1.jpg', 'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/70/70/72707070-5aa5-8cbb-c160-c93033ce16a3/Simulator_Screenshot_-_iPhone_17_-_2026-05-20_at_23.26.20.png/600x1300bb.jpg', 'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/fd/d3/5afdd3ca-2551-65d5-6c06-88d8d2532a35/Simulator_Screenshot_-_iPhone_17_-_2026-05-20_at_23.26.54.png/600x1300bb.jpg', 'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/65/cf/8d65cf69-a10b-f39e-8567-55f9ed1e0809/Simulator_Screenshot_-_iPhone_17_-_2026-05-20_at_23.27.09.png/600x1300bb.jpg', 'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/f3/2f/87f32f8d-21fa-76b7-675f-882b04333bd1/Simulator_Screenshot_-_iPhone_17_-_2026-05-20_at_23.27.32.png/600x1300bb.jpg', 'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/4f/98/264f9874-bfd0-a6c8-6f63-53bfbc266563/Simulator_Screenshot_-_iPhone_17_-_2026-05-20_at_23.27.47.png/600x1300bb.jpg', 'https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/3a/88/573a8878-99ec-3d5d-0387-734e9e7baa20/Simulator_Screenshot_-_iPhone_17_-_2026-05-20_at_23.28.51.png/600x1300bb.jpg'],
 pactua: ['motor', 'assets/pactua-1.jpg', 'assets/pactua-2.jpg', 'assets/pactua-3.jpg'],
+breu: ['assets/breu-1.jpg', 'assets/breu-2.jpg', 'assets/breu-3.jpg'],
 creche: ['assets/creche-1.jpg', 'assets/creche-2.jpg'],
 hub: ['assets/hub-1.jpg', 'assets/hub-2.jpg', 'assets/hub-3.jpg', 'assets/hub-4.jpg', 'assets/hub-5.jpg', 'assets/hub-6.jpg'],
 aval: ['assets/avaliacoes-1.jpg', 'assets/avaliacoes-2.jpg'],
@@ -514,7 +518,7 @@ heroLine: 'Construo produtos de IA aplicada que saem do protótipo e entram em u
 ctaProjects: 'Ver projetos', highlightsLabel: 'Destaques', projTitle: 'Projetos selecionados', myRole: 'Meu papel:',
 leadTitle: 'Liderança e comunidade', awardsTitle: 'Prêmios e conquistas', navAwards: 'Prêmios', olyTitle: 'Olimpíadas científicas', olySub: 'Medalhista nacional desde 2017, com formação matemática no IMPA (PIC e PIC Avançado).', eduTitle: 'Formação e certificações',
 contactTitle: 'Vamos construir algo que entre em uso.', contactLine: 'Aberto a conversas sobre IA aplicada, parcerias com a LIA e trocas sobre produtos AI-native.',
-emailPh: 'evandroichirofusesakai@gmail.com', githubPh: 'github.com/ichirofsk', shotLabel: 'Tela', shotsLabel: 'Telas do projeto', photoAlt: 'Foto de Evandro Ichiro Fuse Sakai', shotMotor: 'Motor em ação (ilustração)', seeGithub: 'Ver no GitHub ›', seeStore: 'Ver na App Store ›', mConv: 'conversa', mMotor: 'motor', mAudit: 'auditoria', mOffer: 'proposta'
+emailPh: 'evandroichirofusesakai@gmail.com', githubPh: 'github.com/ichirofsk', shotLabel: 'Tela', shotsLabel: 'Telas do projeto', photoAlt: 'Foto de Evandro Ichiro Fuse Sakai', shotMotor: 'Motor em ação (ilustração)', seeGithub: 'Ver no GitHub ›', seeStore: 'Ver na App Store ›', seeVideo: 'Ver a demo em vídeo ›', mConv: 'conversa', mMotor: 'motor', mAudit: 'auditoria', mOffer: 'proposta'
 },
 en: {
 lang: 'en', navLabel: 'Sections', navExp: 'Experience', navProj: 'Projects', navLead: 'Leadership', navEdu: 'Education', navContact: 'Contact',
@@ -524,7 +528,7 @@ heroLine: 'I build applied AI products that make it past the prototype and into 
 ctaProjects: 'See projects', highlightsLabel: 'Highlights', projTitle: 'Selected projects', myRole: 'My role:',
 leadTitle: 'Leadership and community', awardsTitle: 'Awards and achievements', navAwards: 'Awards', olyTitle: 'Science olympiads', olySub: 'National medalist since 2017, with mathematical training at IMPA (PIC and Advanced PIC).', eduTitle: 'Education and certifications',
 contactTitle: "Let's build something people actually use.", contactLine: 'Open to conversations about applied AI, partnerships with LIA and exchanges about AI-native products.',
-emailPh: 'evandroichirofusesakai@gmail.com', githubPh: 'github.com/ichirofsk', shotLabel: 'Screen', shotsLabel: 'Project screens', photoAlt: 'Photo of Evandro Ichiro Fuse Sakai', shotMotor: 'Engine at work (illustration)', seeGithub: 'View on GitHub ›', seeStore: 'View on the App Store ›', mConv: 'conversation', mMotor: 'engine', mAudit: 'audit', mOffer: 'offer'
+emailPh: 'evandroichirofusesakai@gmail.com', githubPh: 'github.com/ichirofsk', shotLabel: 'Screen', shotsLabel: 'Project screens', photoAlt: 'Photo of Evandro Ichiro Fuse Sakai', shotMotor: 'Engine at work (illustration)', seeGithub: 'View on GitHub ›', seeStore: 'View on the App Store ›', seeVideo: 'Watch the video demo ›', mConv: 'conversation', mMotor: 'engine', mAudit: 'audit', mOffer: 'offer'
 }
 };
 
@@ -563,6 +567,9 @@ role: 'escopo, regras de negócio, design e desenvolvimento', tags: ['Next.js', 
 { illus: 'pactua', illusAlt: 'Telas da demo da Pactua: painel do gestor, atendimento auditado e fechamento com PIX (dados sintéticos do desafio)', kind: 'Hackathon · Agentes de IA', name: 'Pactua', badge: '3º lugar · Hackathon VX (Visagio)',
 desc: 'Negociação de dívidas que descobre antes de propor, feita para o desafio de cobrança em escala de uma operadora fictícia. A Clara, agente LLM no Amazon Bedrock, conversa e descobre quanto cabe e quando a pessoa recebe; um motor escolhe a proposta, a API oficial calcula e uma auditoria confere cada mensagem antes de sair. No laboratório, nos mesmos 80 clientes simulados, recuperou 1,54× o que a cobrança atual recupera, com 0 violações da política contra 5. Time IMPUC, de alunos do IMPA Tech e da PUC-Rio.',
 role: 'PO, responsável pelo modelo de negócio e pela concepção do laboratório de simulação', tags: ['Amazon Bedrock', 'Agentes LLM', 'Simulação', 'Auditoria'] },
+{ illus: 'breu', illusAlt: 'Telas do BREU: mapa de uma queda simulada em Laranjeiras, relatório de exemplo com causa, prejuízos e linha do tempo, e carteira da administradora (dados fictícios)', kind: 'Hackathon · Agentes de IA', name: 'BREU', badge: '', link: 'https://github.com/ichirofsk/BuildersDay-Energia', video: 'https://youtu.be/DLdmcLX3wWo',
+desc: 'Prova da falta de luz para condomínios, feita em um dia no Builders Day (1565 × Taicor), na trilha aberta. Quando vários prédios caem juntos, um agente com Claude consulta sensores, clima e chamados públicos, e um motor estatístico calcula a causa provável. O síndico informa os prejuízos e recebe um dossiê com a linha do tempo medida e o pedido de ressarcimento à distribuidora. Entrevistamos um síndico do Rio no mesmo dia. Sensores, prédios e a API da distribuidora são simulados. Feito em equipe com Plácido, Samuel e Luiz. Também por meio deste projeto, fui um dos 2 selecionados para o verão da 1565.',
+role: 'criação do produto, construção e gestão do time', tags: ['Claude', 'FastAPI', 'Naive Bayes', 'Dados públicos'] },
 { illus: 'aval', illusAlt: 'Painel do gestor com médias, aprovados e entregas por avaliação (dados anonimizados)', kind: 'Produto interno · Convem', name: 'Plataforma de avaliações de compliance', badge: '',
 desc: 'Provas de conhecimento sobre compliance e gestão, com tentativas ilimitadas, respostas comentadas ao final e resultados consolidados em um dashboard do gestor. Deploy real, sem custo de banco de dados.',
 role: 'concepção, desenvolvimento e deploy', tags: ['Deploy', 'Dashboard', 'EdTech corporativa'] },
@@ -653,6 +660,9 @@ role: 'scope, business rules, design and development', tags: ['Next.js', 'Supaba
 { illus: 'pactua', illusAlt: 'Pactua demo screens: manager dashboard, audited conversation and PIX closing (synthetic challenge data)', kind: 'Hackathon · AI agents', name: 'Pactua', badge: '3rd place · Hackathon VX (Visagio)',
 desc: 'Debt negotiation that listens before it offers, built for a debt-collection-at-scale challenge for a fictional telecom. Clara, an LLM agent on Amazon Bedrock, finds out what the person can afford and when they get paid; an engine picks the offer, the official API calculates it, and an audit layer checks every message before it goes out. In the lab, on the same 80 simulated customers, it recovered 1.54× what the current collection process does, with 0 policy violations versus 5. Team IMPUC, students from IMPA Tech and PUC-Rio.',
 role: 'PO, owning the business model and the design of the simulation lab', tags: ['Amazon Bedrock', 'LLM agents', 'Simulation', 'Audit'] },
+{ illus: 'breu', illusAlt: 'BREU screens: map of a simulated outage in Laranjeiras, sample report with cause, losses and timeline, and the property manager portfolio (fictional data)', kind: 'Hackathon · AI agents', name: 'BREU', badge: '', link: 'https://github.com/ichirofsk/BuildersDay-Energia', video: 'https://youtu.be/DLdmcLX3wWo',
+desc: 'Power outage evidence for apartment buildings, built in one day at Builders Day (1565 × Taicor), in the open track. When several buildings go dark together, an agent running on Claude checks sensors, weather and public service requests, and a statistical engine works out the likely cause. The building manager enters the losses and gets a case file with the measured timeline and a reimbursement claim to the power utility. We interviewed a building manager in Rio that same day. Sensors, buildings and the utility API are simulated. Built as a team with Plácido, Samuel and Luiz. This project also helped me become one of only 2 people selected for 1565’s summer program.',
+role: 'product creation, development and team management', tags: ['Claude', 'FastAPI', 'Naive Bayes', 'Public data'] },
 { illus: 'aval', illusAlt: 'Manager dashboard with averages, passes and submissions per assessment (anonymized data)', kind: 'Internal product · Convem', name: 'Compliance assessment platform', badge: '',
 desc: 'Knowledge tests on compliance and management with unlimited retakes, explained answers at the end and results rolled up into a manager dashboard. Deployed to production with zero database cost.',
 role: 'concept, development and deployment', tags: ['Deploy', 'Dashboard', 'Corporate learning'] },
@@ -738,6 +748,7 @@ hasShots: !!SHOTS[p.illus],
 hasThumbs: (SHOTS[p.illus] || []).length > 1,
 hasLink: !!p.link,
 hasLink2: !!p.link2,
+hasVideo: !!p.video,
 fit: p.illus === 'antikaos' ? 'contain' : 'cover',
 pos: p.illus === 'antikaos' ? 'center' : 'top left',
 cur: SHOTS[p.illus] ? SHOTS[p.illus][(this.state.shot || {})[p.illus] || 0] : '',
